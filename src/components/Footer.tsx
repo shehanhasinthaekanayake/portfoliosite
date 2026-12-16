@@ -48,7 +48,7 @@ export function Footer() {
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-              Built with Next.js · Deployed on GitHub Pages
+              Built with Next.js · Deployed on Netlify
             </p>
             <Link
               href="/#top"

@@ -1,0 +1,7 @@
+[build]
+  command = 'NEXT_PUBLIC_SITE_URL="$URL" npm run check'
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_PUBLIC_BASE_PATH = ""
