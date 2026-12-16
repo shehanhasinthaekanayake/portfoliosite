@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Pulsy concept preview</title>
+  <desc id="desc">An incoming email with an attachment flows through AI understanding into a structured data output card.</desc>
+  <defs>
+    <radialGradient id="glowOrange" cx="80%" cy="8%" r="72%">
+      <stop offset="0%" stop-color="#ff6a3d" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#ff6a3d" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ff6a3d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowWarm" cx="6%" cy="92%" r="55%">
+      <stop offset="0%" stop-color="#f0c987" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#f0c987" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="flowStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6a3d" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ff6a3d" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 H 0 V 60" fill="none" stroke="#f3efe5" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.42" />
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#ff6a3d" flood-opacity="0.3" />
+    </filter>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: "Manrope", "Segoe UI", Helvetica, Arial, sans-serif; }
+      .serif { font-family: "Instrument Serif", Georgia, "Times New Roman", serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="900" fill="#151410" />
+  <rect width="1200" height="900" fill="url(#grid)" />
+  <rect width="1200" height="900" fill="url(#glowOrange)" />
+  <rect width="1200" height="900" fill="url(#glowWarm)" />
+
+  <!-- Header -->
+  <g>
+    <circle cx="78" cy="62" r="16" fill="#ff6a3d" />
+    <circle cx="78" cy="62" r="5.5" fill="#151410" />
+    <circle cx="78" cy="62" r="24" fill="none" stroke="#ff6a3d" stroke-opacity="0.35" />
+    <text x="104" y="73" class="serif" font-size="36" font-style="italic" fill="#f3efe5">Pulsy</text>
+    <text x="1128" y="67" text-anchor="end" class="mono" font-size="12" letter-spacing="3" fill="#9a9487">CONCEPT PREVIEW — 01</text>
+    <line x1="60" y1="104" x2="1140" y2="104" stroke="#f3efe5" stroke-opacity="0.1" />
+  </g>
+
+  <!-- Connectors -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 452 410 C 520 410, 520 398, 566 398" stroke="url(#flowStroke)" stroke-width="2.5" stroke-dasharray="7 9" />
+    <path d="M 716 398 C 750 398, 756 404, 792 404" stroke="#f3efe5" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 8" />
+    <circle cx="452" cy="410" r="5" fill="#ff6a3d" />
+    <circle cx="792" cy="404" r="5" fill="#f3efe5" fill-opacity="0.75" />
+  </g>
+
+  <!-- Incoming email card -->
+  <g transform="rotate(-3 257 420)">
+    <rect x="62" y="234" width="392" height="378" rx="26" fill="#f5f0e5" filter="url(#cardShadow)" />
+    <rect x="88" y="262" width="44" height="44" rx="13" fill="#e5ddcd" />
+    <path d="M 100 279 H 120 V 292 H 100 Z M 100 279 L 110 287 L 120 279" fill="none" stroke="#1b1913" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="148" y="281" class="sans" font-size="22" font-weight="700" fill="#1b1913">Incoming email</text>
+    <text x="148" y="307" class="mono" font-size="12.5" letter-spacing="1.2" fill="#7a7466">WITH ATTACHMENT</text>
+    <line x1="88" y1="330" x2="428" y2="330" stroke="#d8d0bf" />
+    <rect x="88" y="354" width="236" height="11" rx="5.5" fill="#1b1913" fill-opacity="0.86" />
+    <rect x="88" y="380" width="168" height="9" rx="4.5" fill="#8f887a" fill-opacity="0.75" />
+    <rect x="88" y="402" width="216" height="9" rx="4.5" fill="#8f887a" fill-opacity="0.55" />
+    <rect x="88" y="424" width="126" height="9" rx="4.5" fill="#8f887a" fill-opacity="0.55" />
+
+    <rect x="88" y="462" width="232" height="58" rx="15" fill="#fffbf2" stroke="#d8d0bf" />
+    <rect x="101" y="475" width="32" height="32" rx="9" fill="#f4d9cd" />
+    <path d="M 111 483 H 123 V 498 H 111 Z M 114 488 H 120 M 114 492 H 120" fill="none" stroke="#b8411c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="145" y="488" class="sans" font-size="16" font-weight="700" fill="#1b1913">invoice.pdf</text>
+    <text x="145" y="507" class="sans" font-size="12.5" fill="#7a7466">PDF attachment</text>
+
+    <rect x="88" y="540" width="164" height="36" rx="18" fill="#1b1913" />
+    <circle cx="108" cy="558" r="4" fill="#ff6a3d" />
+    <text x="121" y="562.5" class="sans" font-size="13" font-weight="600" fill="#f5f0e5">Email + attachments</text>
+  </g>
+
+  <!-- AI understanding node -->
+  <g>
+    <text x="641" y="236" text-anchor="middle" class="mono" font-size="12" letter-spacing="2.4" fill="#b7b0a1">02 / UNDERSTAND</text>
+    <circle cx="641" cy="398" r="126" fill="none" stroke="#ff6a3d" stroke-opacity="0.14" />
+    <circle cx="641" cy="398" r="92" fill="none" stroke="#ff6a3d" stroke-opacity="0.26" stroke-dasharray="3 8" />
+    <circle cx="641" cy="398" r="60" fill="#22150f" stroke="#ff6a3d" stroke-opacity="0.45" />
+    <circle cx="641" cy="398" r="44" fill="#ff6a3d" filter="url(#softShadow)" />
+    <g fill="#1b0c06">
+      <path d="M 641 371 C 644 386, 647 389, 662 392 C 647 395, 644 398, 641 413 C 638 398, 635 395, 620 392 C 635 389, 638 386, 641 371 Z" />
+      <path d="M 660 406 C 661.5 413, 663 414.5, 670 416 C 663 417.5, 661.5 419, 660 426 C 658.5 419, 657 417.5, 650 416 C 657 414.5, 658.5 413, 660 406 Z" fill-opacity="0.8" />
+      <path d="M 621 405 C 622.2 410.5, 623.5 411.8, 629 413 C 623.5 414.2, 622.2 415.5, 621 421 C 619.8 415.5, 618.5 414.2, 613 413 C 618.5 411.8, 619.8 410.5, 621 405 Z" fill-opacity="0.75" />
+    </g>
+    <!-- orbit dots -->
+    <circle cx="641" cy="272" r="5" fill="#ff6a3d" />
+    <circle cx="733" cy="464" r="4" fill="#f3efe5" fill-opacity="0.7" />
+    <circle cx="549" cy="464" r="4" fill="#f3efe5" fill-opacity="0.35" />
+
+    <text x="641" y="580" text-anchor="middle" class="serif" font-size="42" font-style="italic" fill="#f3efe5">AI understanding</text>
+    <text x="641" y="610" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.6" fill="#9a9487">CONTENT · INTENT · BUSINESS CONTEXT</text>
+  </g>
+
+  <!-- Structured output card -->
+  <g>
+    <rect x="796" y="226" width="342" height="438" rx="26" fill="#201e19" stroke="#3b372e" filter="url(#cardShadow)" />
+    <circle cx="828" cy="266" r="5" fill="#ff6a3d" />
+    <text x="844" y="273" class="sans" font-size="21" font-weight="700" fill="#f3efe5">Structured output</text>
+    <circle cx="1098" cy="264" r="12" fill="#1f3529" stroke="#8fd3b0" stroke-opacity="0.7" />
+    <path d="M 1092.5 264.5 L 1096.5 268.5 L 1104 260.5" fill="none" stroke="#a7e3c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="828" y="299" class="mono" font-size="11.5" letter-spacing="1.5" fill="#9a9487">CONFIGURABLE EXTRACTION</text>
+    <line x1="828" y1="318" x2="1106" y2="318" stroke="#f3efe5" stroke-opacity="0.1" />
+
+    <!-- field rows -->
+    <text x="828" y="354" class="mono" font-size="11.5" letter-spacing="1.4" fill="#a7a195">VENDOR</text>
+    <rect x="974" y="343" width="132" height="11" rx="5.5" fill="#f3efe5" fill-opacity="0.88" />
+    <line x1="828" y1="372" x2="1106" y2="372" stroke="#f3efe5" stroke-opacity="0.07" />
+
+    <text x="828" y="404" class="mono" font-size="11.5" letter-spacing="1.4" fill="#a7a195">INVOICE NO.</text>
+    <rect x="974" y="393" width="94" height="11" rx="5.5" fill="#ff8a63" />
+    <line x1="828" y1="422" x2="1106" y2="422" stroke="#f3efe5" stroke-opacity="0.07" />
+
+    <text x="828" y="454" class="mono" font-size="11.5" letter-spacing="1.4" fill="#a7a195">DUE DATE</text>
+    <rect x="974" y="443" width="78" height="11" rx="5.5" fill="#f3efe5" fill-opacity="0.7" />
+    <line x1="828" y1="472" x2="1106" y2="472" stroke="#f3efe5" stroke-opacity="0.07" />
+
+    <text x="828" y="504" class="mono" font-size="11.5" letter-spacing="1.4" fill="#a7a195">LINE ITEMS</text>
+    <rect x="974" y="490" width="132" height="8" rx="4" fill="#f3efe5" fill-opacity="0.55" />
+    <rect x="974" y="504" width="112" height="8" rx="4" fill="#f3efe5" fill-opacity="0.4" />
+    <rect x="974" y="518" width="88" height="8" rx="4" fill="#f3efe5" fill-opacity="0.3" />
+    <line x1="828" y1="542" x2="1106" y2="542" stroke="#f3efe5" stroke-opacity="0.07" />
+
+    <text x="828" y="574" class="mono" font-size="11.5" letter-spacing="1.4" fill="#a7a195">TOTAL</text>
+    <rect x="974" y="563" width="86" height="11" rx="5.5" fill="#ff6a3d" />
+
+    <rect x="824" y="596" width="286" height="42" rx="13" fill="#2a2822" stroke="#3b372e" />
+    <circle cx="845" cy="617" r="4.5" fill="#8fd3b0" />
+    <text x="858" y="621.5" class="sans" font-size="13" font-weight="600" fill="#dcd7cb">Ready for downstream workflows</text>
+  </g>
+
+  <!-- Workflow rail -->
+  <g>
+    <line x1="60" y1="742" x2="1140" y2="742" stroke="#f3efe5" stroke-opacity="0.12" />
+    <g class="mono" font-size="12" letter-spacing="1.8" fill="#9a9487">
+      <circle cx="70" cy="742" r="5" fill="#ff6a3d" />
+      <text x="86" y="771" fill="#f3efe5">01  CAPTURE</text>
+      <circle cx="352" cy="742" r="5" fill="#ff6a3d" fill-opacity="0.75" />
+      <text x="368" y="771">02  UNDERSTAND</text>
+      <circle cx="634" cy="742" r="5" fill="#ff6a3d" fill-opacity="0.5" />
+      <text x="650" y="771">03  STRUCTURE</text>
+      <circle cx="916" cy="742" r="5" fill="#f3efe5" fill-opacity="0.35" />
+      <text x="932" y="771">04  AUTOMATE</text>
+    </g>
+  </g>
+
+  <!-- Footer line -->
+  <g>
+    <text x="62" y="841" class="serif" font-size="31" font-style="italic" fill="#f3efe5">From inbox to structured data.</text>
+    <text x="1138" y="838" text-anchor="end" class="mono" font-size="11.5" letter-spacing="2" fill="#9a9487">AI EMAIL AUTOMATION</text>
+  </g>
+</svg>
