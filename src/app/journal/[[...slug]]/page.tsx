@@ -147,8 +147,14 @@ function ArticleView({ article }: { article: Article }) {
 
             <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-y border-line py-5">
               <div className="flex items-center gap-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink font-mono text-[10px] font-bold text-canvas">
-                  {profile.initials}
+                <span className="h-9 w-9 shrink-0 overflow-hidden rounded-full">
+                  <AssetImage
+                    src="/images/profile.jpg"
+                    alt="Portrait of Shehan Hasintha Ekanayake"
+                    width={900}
+                    height={900}
+                    className="h-full w-full object-cover"
+                  />
                 </span>
                 <div>
                   <p className="text-sm font-semibold text-ink">{profile.name}</p>

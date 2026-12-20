@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import { AssetImage } from "@/components/ui/AssetImage";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 import { heroCopy, profile } from "@/data/profile";
 
 function HeroPlate() {
   return (
     <div className="relative mx-auto w-full max-w-[29rem] lg:max-w-none">
-      <div className="relative aspect-[4/4.8] overflow-hidden rounded-[2rem] border border-line bg-elevated shadow-[0_44px_90px_-58px_rgba(0,0,0,0.4)] sm:aspect-[16/11] lg:aspect-[4/4.8]">
+      <div className="relative aspect-[4/4.8] overflow-hidden rounded-[2rem] border border-line bg-elevated shadow-[0_44px_90px_-58px_rgba(0,0,0,0.4)]">
         <div
           aria-hidden="true"
           className="absolute inset-0"
@@ -32,8 +33,8 @@ function HeroPlate() {
           AI × Product × Engineering
         </span>
 
-        <div className="absolute inset-0 flex items-center justify-center pb-12 pt-6">
-          <div className="relative aspect-square w-[72%] max-w-[21rem]">
+        <div className="absolute inset-x-0 bottom-28 top-8 flex items-center justify-center sm:bottom-[7.5rem] sm:top-10">
+          <div className="relative aspect-square h-full max-h-[23rem] w-auto max-w-[82%]">
             <svg viewBox="0 0 400 400" className="h-full w-full" aria-hidden="true">
               <circle cx="200" cy="200" r="192" fill="none" stroke="var(--line)" strokeWidth="1" />
               <circle
@@ -94,18 +95,20 @@ function HeroPlate() {
 
             <div className="absolute inset-0 flex items-center justify-center">
               <div
-                className="relative flex h-[40%] w-[40%] items-center justify-center rounded-full bg-ink"
+                className="relative h-[54%] w-[54%] overflow-hidden rounded-full border-[5px] border-elevated bg-surface"
                 style={{ boxShadow: "0 32px 64px -26px var(--glow)" }}
               >
+                <AssetImage
+                  src="/images/profile.jpg"
+                  alt="Portrait of Shehan Hasintha Ekanayake"
+                  width={900}
+                  height={900}
+                  priority
+                  className="h-full w-full object-cover"
+                />
                 <span
                   aria-hidden="true"
-                  className="-mt-1 font-display text-[clamp(3.3rem,9vw,4.4rem)] italic leading-none text-canvas lg:text-[4.25rem]"
-                >
-                  S
-                </span>
-                <span
-                  aria-hidden="true"
-                  className="absolute right-[12%] top-[8%] h-3.5 w-3.5 rounded-full bg-accent ring-4 ring-elevated"
+                  className="absolute right-[10%] top-[10%] h-3.5 w-3.5 rounded-full bg-accent ring-4 ring-elevated"
                 />
               </div>
             </div>
@@ -165,42 +168,25 @@ export function Hero() {
                 <span aria-hidden="true" className="h-1.5 w-1.5 animate-blink rounded-full bg-accent" />
                 <span className="eyebrow text-accent-strong">Portfolio · 2026</span>
               </span>
-              <span aria-hidden="true" className="hidden h-px w-6 bg-line-strong sm:inline-block" />
-              <span className="eyebrow text-muted">{heroCopy.nameKicker}</span>
             </p>
 
             <h1
               id="hero-heading"
-              className="mt-6 font-display text-[clamp(2.15rem,10.4vw,5.2rem)] leading-[0.94] tracking-[-0.028em] text-ink lg:mt-7 lg:text-[clamp(3rem,5.6vw,5.2rem)]"
+              className="mt-5 font-display text-[clamp(2.9rem,12vw,5.8rem)] leading-[0.92] tracking-[-0.028em] text-ink lg:mt-6 lg:text-[clamp(3.6rem,6.2vw,6rem)]"
             >
-              <span className="block">Building technology.</span>
+              <span className="block">Shehan Hasintha</span>
               <span className="block">
-                Creating <em className="display-italic text-accent">products.</em>
-              </span>
-              <span className="block">Exploring what’s</span>
-              <span className="flex items-center gap-4">
-                <em className="display-italic">possible.</em>
-                <span aria-hidden="true" className="mt-2 hidden h-9 w-20 shrink-0 text-accent sm:block lg:mt-4 lg:w-24">
-                  <svg viewBox="0 0 110 40" fill="none" className="h-full w-full">
-                    <path
-                      d="M2 31C25 10 58 5 104 15"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                    />
-                    <path
-                      d="M94 6L105 15L92 21"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </span>
+                <em className="display-italic text-accent">Ekanayake</em>
               </span>
             </h1>
 
-            <p className="mt-7 max-w-[35rem] text-pretty text-[1.02rem] leading-[1.78] text-muted sm:text-[1.1rem]">
+            <p className="mt-6 max-w-[32rem] font-display text-[clamp(1.5rem,2.6vw,2rem)] leading-[1.2] tracking-[-0.01em] text-ink/90">
+              Building technology. Creating{" "}
+              <em className="display-italic text-accent">products.</em> Exploring what’s{" "}
+              <em className="display-italic">possible.</em>
+            </p>
+
+            <p className="mt-5 max-w-[35rem] text-pretty text-[1.02rem] leading-[1.78] text-muted sm:text-[1.1rem]">
               {profile.description}
             </p>
 

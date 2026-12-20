@@ -12,20 +12,21 @@ export const profile = {
   name: "Shehan Hasintha Ekanayake",
   shortName: "Shehan Ekanayake",
   firstName: "Shehan",
-  initials: "SE",
   description:
     "I'm a software engineer and entrepreneur interested in building AI-powered products, solving complex engineering problems, and turning ideas into useful technology.",
   labels: ["Senior Software Engineer", "AI Product Builder", "Entrepreneur"] as const,
   email: "shehan.hasintha.ekanayake@gmail.com",
-  githubUrl: "https://github.com/Shehan-develop",
-  githubHandle: "@Shehan-develop",
+  githubAccounts: [
+    { handle: "@SHEHANhasintha", url: "https://github.com/SHEHANhasintha" },
+    { handle: "@shehanhasinthaekanayake", url: "https://github.com/shehanhasinthaekanayake" },
+    { handle: "@Shehan-develop", url: "https://github.com/Shehan-develop" },
+  ] as const,
   /** Add your LinkedIn profile URL (for example "https://www.linkedin.com/in/your-handle") to show it across the site. */
   linkedinUrl: "",
   linkedinHandle: "",
 } as const;
 
 export const heroCopy = {
-  nameKicker: "Shehan Hasintha Ekanayake",
   primaryCta: { label: "Explore my work", href: "/#work" },
   secondaryCta: { label: "Get in touch", href: "/#contact" },
   socialHeading: "Elsewhere",
@@ -43,12 +44,12 @@ export function getSocialLinks(): SocialLink[] {
     });
   }
 
-  if (profile.githubUrl) {
+  for (const account of profile.githubAccounts) {
     links.push({
       kind: "github",
       label: "GitHub",
-      handle: profile.githubHandle || "GitHub",
-      url: profile.githubUrl,
+      handle: account.handle,
+      url: account.url,
     });
   }
 

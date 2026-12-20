@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/ui/Reveal";
+import { AssetImage } from "@/components/ui/AssetImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { aboutCopy, profile } from "@/data/profile";
 
@@ -37,8 +38,14 @@ export function About() {
                     “{aboutCopy.quote}”
                   </blockquote>
                   <div className="relative mt-12 flex items-center gap-3 border-t border-canvas/15 pt-5">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent font-mono text-[11px] font-bold text-accent-ink">
-                      {profile.initials}
+                    <span className="h-10 w-10 shrink-0 overflow-hidden rounded-full ring-2 ring-accent">
+                      <AssetImage
+                        src="/images/profile.jpg"
+                        alt="Portrait of Shehan Hasintha Ekanayake"
+                        width={900}
+                        height={900}
+                        className="h-full w-full object-cover"
+                      />
                     </span>
                     <div>
                       <p className="text-sm font-semibold text-canvas">{profile.name}</p>

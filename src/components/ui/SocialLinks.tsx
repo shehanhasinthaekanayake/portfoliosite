@@ -48,15 +48,20 @@ export function SocialLinks({
         const isExternal = link.kind !== "email";
 
         return (
-          <li key={link.kind}>
+          <li key={link.url}>
             <a
               href={link.url}
               {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className={`link-swipe text-[13.5px] font-medium transition-colors duration-300 ${linkColor}`}
             >
               <SocialIcon kind={link.kind} />
-              <span>{link.label}</span>
-              {showHandle && link.handle && (
+              <span>
+                {link.label}
+                {link.kind === "github" && link.handle && (
+                  <span className="font-normal opacity-70"> {link.handle}</span>
+                )}
+              </span>
+              {showHandle && link.kind !== "github" && link.handle && (
                 <span className="hidden text-[12px] font-normal opacity-70 sm:inline">{link.handle}</span>
               )}
             </a>
